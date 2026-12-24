@@ -12,4 +12,4 @@ This portfolio includes:
 
 The projects and media were made with AI tools (Claude, ChatGPT, Gemini, Grok, Canva). I did the planning, prompting, checking and publishing.
 
-Contact: shivanivaydande8@gmail.com · [LinkedIn](https://www.linkedin.com/in/shivanivayadande-5627493a7/)
+Contact: shivanivaydande8@gmail.com · [LinkedIn](https://www.linkedin.com/in/shivani-vayadande-5627493a7/)
